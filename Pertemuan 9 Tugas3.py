@@ -24,3 +24,27 @@ def selisih (a, b):
 
 hasilSelisih = selisih(totalMulai, totalSelesai)
 print(f"Hitung selisih:\n{hasilSelisih[2]} Jam - {hasilSelisih[1]} Menit - {hasilSelisih[0]} detik")
+
+
+
+"""
+Nama: Danish Azizi
+NIM: 2508325
+Kelas: 1A
+"""
+
+kesempatan = 3
+username = "Daspro2023"
+password = "Latihan"
+
+inputUsername = input("Masukkan Usename: ")
+while kesempatan > 0 :
+    kesempatan -= 1
+    inputPassword = input("Masukkan Password: ")
+    if (password == inputPassword):
+        print("Selamat Anda berhasil Login")
+        break
+    elif (kesempatan >0):
+        print(f"Password salah! Kesempatanmu tersisa {kesempatan} kali lagi")
+    elif (kesempatan==0):
+        print("Kesempatan anda sudah habis, anda akan keluar dari menu login")
